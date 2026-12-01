@@ -1,7 +1,7 @@
 // Настройки сайта. Этот файл можно править руками: пересборка не нужна.
 window.CONFIG = {
   brand: 'Planum',
-  endpoint: 'https://script.google.com/macros/s/AKfycbxTx2MWSWFg6rq-8cyipmHo7wwKGbtcdYAMUm-y8ZyNRXfEVMF3vk3t4MzD6AUuhnk/exec', // URL веб-приложения Apps Script
+  endpoint: 'https://script.google.com/macros/s/AKfycbwdA73g9P95XwN6YRPYW4Gm5dqSr3HK5dhGQQ1MID-IdqxMtCb3dUn8Wx9aIB6y3mz9/exec', // URL веб-приложения Apps Script
   metrikaId: null,         // номер счётчика Яндекс Метрики
   telegram: '@platoplatesbot',
   team: [],                // [{ name, role, photo }] — секция «Команда» появится, когда список не пустой
