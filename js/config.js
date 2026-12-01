@@ -1,7 +1,7 @@
 // Настройки сайта. Этот файл можно править руками: пересборка не нужна.
 window.CONFIG = {
   brand: 'Planum',
-  endpoint: 'TODO',        // URL веб-приложения Apps Script. 'TODO' = демо: заявки никуда не уходят
+  endpoint: 'https://script.google.com/macros/s/AKfycbxTx2MWSWFg6rq-8cyipmHo7wwKGbtcdYAMUm-y8ZyNRXfEVMF3vk3t4MzD6AUuhnk/exec', // URL веб-приложения Apps Script
   metrikaId: null,         // номер счётчика Яндекс Метрики
   telegram: '@TODO',
   team: [],                // [{ name, role, photo }] — секция «Команда» появится, когда список не пустой
