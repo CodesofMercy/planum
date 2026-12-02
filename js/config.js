@@ -10,7 +10,7 @@ window.CONFIG = {
     { name: 'Mansur', role: 'CMO' },
     { name: 'Iv', role: 'CTO' },
   ],
-  price: { cover: 34.99, delivery: 10, total: 44.99 },
+  price: { cover: 29.99, delivery: 10, total: 39.99 },
   usdUzs: 12017.7,         // курс ЦБ (cbu.uz) на usdUzsDate
   usdUzsDate: '28.11.2026',
   langs: ['ru', 'en', 'uz'],
